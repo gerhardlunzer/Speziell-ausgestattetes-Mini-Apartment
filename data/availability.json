@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:21:27Z",
+  "updatedAt": "2026-12-09T11:17:28Z",
   "booked": [
     {
       "start": "2025-09-25",
@@ -50,12 +50,12 @@
       "endExclusive": "2027-09-03"
     },
     {
-      "start": "2027-12-08",
-      "endExclusive": "2027-12-09"
+      "start": "2027-12-09",
+      "endExclusive": "2027-12-10"
     },
     {
       "start": "2028-03-20",
-      "endExclusive": "2028-06-08"
+      "endExclusive": "2028-06-09"
     }
   ]
 }
